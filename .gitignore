@@ -25,6 +25,7 @@ DerivedData
 *.dSYM.zip
 *.xcuserstate
 project.xcworkspace
+/ios/**/xcshareddata/xcschemes/
 
 # Android/IntelliJ
 #
@@ -34,3 +35,6 @@ build/
 local.properties
 *.iml
 
+# React native
+#
+react-native/node_modules
